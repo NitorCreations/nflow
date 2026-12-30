@@ -4,6 +4,25 @@
 
 **Details**
 
+- Dependency updates
+  - apache cxf 4.2.5
+  - commons-lang3 3.22.0
+  - guava 33.8.0-jre
+  - hibernate validator 9.2.0.Final
+  - jackson 2.23
+  - jackson-databind, jackson-joda and jackson-jakarta-rs-json-provider 3.3.1
+  - jetty 12.1.16
+  - joda-time 2.15.2
+  - logback 1.6.10
+  - mssql 13.6.3.jre11
+  - ojdbc11 23.26.4.0.0
+  - postgresql 42.7.15
+  - reactor-core 3.9.1
+  - reactor-netty 1.4.1
+  - spring 7.1.1
+  - swagger 2.2.56
+  - h2 2.6.260
+  - mockito 5.25.0
 - nflow-explorer dependency updates
   - pnpm 12.31.0
   - typescript 7.1.2
