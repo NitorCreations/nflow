@@ -786,13 +786,13 @@ public class WorkflowInstanceDaoTest extends BaseDaoTest {
     return preparePostgreSQLDao(jdbcTemplate, mock(ExecutorDao.class), env);
   }
 
-  private WorkflowInstanceDao preparePostgreSQLDao(JdbcTemplate jdbcTemplate, ExecutorDao eDao, Environment env) {
+  private WorkflowInstanceDao preparePostgreSQLDao(JdbcTemplate jdbcTemplate, ExecutorDao eDao, Environment environment) {
     lenient().when(eDao.getExecutorGroupCondition()).thenReturn("group matches");
     lenient().when(eDao.getExecutorId()).thenReturn(42);
     NamedParameterJdbcTemplate namedJdbc = mock(NamedParameterJdbcTemplate.class);
     TransactionTemplate transactionTemplate = mock(TransactionTemplate.class);
     WorkflowInstanceDao d = new WorkflowInstanceDao(new PostgreSQLVariants(), jdbcTemplate, transactionTemplate, namedJdbc, eDao,
-        workflowInstanceExecutor, workflowInstanceFactory, env);
+        workflowInstanceExecutor, workflowInstanceFactory, environment);
 
     d.instanceStateTextLength.set(128);
     d.actionStateTextLength.set(128);
