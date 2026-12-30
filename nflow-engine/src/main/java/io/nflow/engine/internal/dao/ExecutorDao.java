@@ -1,7 +1,6 @@
 package io.nflow.engine.internal.dao;
 
 import static io.nflow.engine.internal.dao.DaoUtil.firstColumnLengthExtractor;
-import static io.nflow.engine.internal.dao.DaoUtil.queryReturnedNoKeys;
 import static java.net.InetAddress.getLocalHost;
 import static java.util.Optional.ofNullable;
 import static org.apache.commons.lang3.StringUtils.left;
@@ -19,9 +18,6 @@ import java.util.Collection;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;
 
-import jakarta.inject.Inject;
-import jakarta.inject.Singleton;
-
 import org.joda.time.DateTime;
 import org.slf4j.Logger;
 import org.springframework.core.env.Environment;
@@ -38,6 +34,8 @@ import edu.umd.cs.findbugs.annotations.SuppressFBWarnings;
 import io.nflow.engine.config.NFlow;
 import io.nflow.engine.internal.storage.db.SQLVariants;
 import io.nflow.engine.workflow.executor.WorkflowExecutor;
+import jakarta.inject.Inject;
+import jakarta.inject.Singleton;
 
 /**
  * Use setter injection because constructor injection may not work when nFlow is used in some legacy systems.

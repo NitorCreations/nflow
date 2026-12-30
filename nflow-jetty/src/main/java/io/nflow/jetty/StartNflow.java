@@ -197,7 +197,7 @@ public class StartNflow
     logger.info("nFlow UI static resources served from {}", nflowUiResourceBase);
 
     ServletHolder holder = new ServletHolder(new DefaultServlet());
-    holder.setInitParameter("resourceBase", nflowUiResourceBase);
+    holder.setInitParameter("baseResource", nflowUiResourceBase);
     holder.setInitParameter("pathInfoOnly", "true");
     holder.setInitParameter("dirAllowed", "false");
     holder.setInitParameter("gzip", "true");

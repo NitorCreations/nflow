@@ -4,6 +4,44 @@
 
 **Details**
 
+- Dependency updates
+  - apache cxf 4.2.5
+  - commons-lang3 3.22.0
+  - guava 33.8.0-jre
+  - hibernate validator 9.2.0.Final
+  - jackson 2.23
+  - jackson-databind, jackson-joda and jackson-jakarta-rs-json-provider 3.3.1
+  - jetty 12.1.16
+  - joda-time 2.15.2
+  - logback 1.6.10
+  - mssql 13.6.3.jre11
+  - ojdbc11 23.26.4.0.0
+  - postgresql 42.7.15
+  - reactor-core 3.9.1
+  - reactor-netty 1.4.1
+  - spring 7.1.1
+  - swagger 2.2.56
+  - h2 2.6.260
+  - mockito 5.25.0
+- nflow-explorer dependency updates
+  - pnpm 12.31.0
+  - typescript 7.1.2
+  - vite 8.4.6
+  - vitest 5.1.2
+  - @vitejs/plugin-react 6.4.0
+  - @mui/material and @mui/icons-material 5.18.0
+  - react-router-dom 7.18.8
+  - @fontsource/roboto 5.3.1
+  - d3 7.9.2
+  - dagre-d3-es 7.1.0
+  - sass 1.109.0
+  - prettier 3.10.3
+  - lint-staged 17.7.1
+  - @types/lodash 4.17.28
+  - @types/node 26.6.12
+  - @types/react 18.3.33
+  - @types/react-dom 18.3.7
+
 ## 11.1.0 (2026-10-25)
 
 **Highlights**

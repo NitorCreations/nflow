@@ -5,3 +5,6 @@ trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 525600 # 365 days in minutes
 blockExoticSubdeps: true
 saveExact: true
+overrides:
+  # MUI requires react-is to match the React version when using React 18 or below
+  'react-is@>=17': 18.3.1
