@@ -24,6 +24,7 @@
   - h2 2.6.260
   - mockito 5.25.0
 - nflow-explorer dependency updates
+  - nodejs 26.15.1
   - pnpm 12.31.0
   - typescript 7.1.2
   - vite 8.4.6
