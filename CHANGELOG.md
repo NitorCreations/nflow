@@ -4,6 +4,25 @@
 
 **Details**
 
+- nflow-explorer dependency updates
+  - pnpm 12.31.0
+  - typescript 7.1.2
+  - vite 8.4.6
+  - vitest 5.1.2
+  - @vitejs/plugin-react 6.4.0
+  - @mui/material and @mui/icons-material 5.18.0
+  - react-router-dom 7.18.8
+  - @fontsource/roboto 5.3.1
+  - d3 7.9.2
+  - dagre-d3-es 7.1.0
+  - sass 1.109.0
+  - prettier 3.10.3
+  - lint-staged 17.7.1
+  - @types/lodash 4.17.28
+  - @types/node 26.6.12
+  - @types/react 18.3.33
+  - @types/react-dom 18.3.7
+
 ## 11.1.0 (2026-10-25)
 
 **Highlights**
