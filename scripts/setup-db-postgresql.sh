@@ -10,7 +10,7 @@ case $DB_VERSION in
     DB_VERSION=15 # supported until Nov/2027
     ;;
   latest)
-    DB_VERSION=18
+    DB_VERSION=19
     ;;
 esac
 
